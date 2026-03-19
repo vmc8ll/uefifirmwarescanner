@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 UEFI Firmware Security Scanner
-Author: Ilya Markin
+Author: vmc8ll
 Purpose: Analyze UEFI firmware images for security vulnerabilities, 
          extract components, and detect known threats.
 Based on: CHIPSEC, FwHunt, and uefi_firmware parser methodologies
